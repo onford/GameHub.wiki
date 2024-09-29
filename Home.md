@@ -1,1 +1,1 @@
-Welcome to the GameHub wiki!
+欢迎来到 GamHub wiki！
